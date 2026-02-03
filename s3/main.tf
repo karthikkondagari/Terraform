@@ -1,11 +1,4 @@
 
-
-
-#s333333333333 
-
-
-
-
 resource "aws_s3_bucket" "static_site" {
   bucket = "kumarhost45hjjnkdsvjndsvnk66"
 
